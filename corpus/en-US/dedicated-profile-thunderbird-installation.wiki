@@ -22,17 +22,15 @@ If you do nothing, your profile data will be different with each installation of
 Yes. You can use the Profile Manager for any installation to set a new default profile for that particular installation. Directions are available in the [[profile manager create and remove thunderbird profiles|Profile Manager]] article. See also the [[Recover user data missing after Thunderbird update]] article.
 
 =What happens to my profile if I downgrade to a previous version of Thunderbird?=
-You should create a new profile to avoid corruption issues.
-
-Starting with [[Find what version of Thunderbird you are using|Thunderbird version]] 68, each Thunderbird installation requires a separate profile. Any previous [[Profiles - Where Thunderbird stores your messages and other user data|profile data]] is saved and associated with the first Thunderbird installation opened after the change.
-
-If you try to launch a Thunderbird installation with a profile that was last used in a newer version, you'll see a warning that using an older version of Thunderbird can corrupt profile data, such as:
+If you try to launch a Thunderbird installation with a profile that was last used by a newer version, you will see a warning that using an older version of Thunderbird can corrupt profile data, such as:
 ;[[Image:TB68_Downgrade_Protection_Prompt]]
-Click the {button Create New Profile} button to start Thunderbird with a new profile.
 
-When you downgrade Thunderbird and use a new profile, any profile that was used in the higher version is still available in the [[profile manager create and remove thunderbird profiles|Profile Manager]], for use in a more recent version of Thunderbird.
+You have two choices:
+# Create a new profile - Click the {button Create New Profile} button to start Thunderbird with a new profile. Creating a new profile can avoid corruption issues.
+# Use an old profile using an override - click the {button Exit} button and proceed to use the "old", previously used profile:
+#* In the directory in which Thunderbird is installed (according to Help > Troubleshooting Information), [https://developer.mozilla.org/en-US/docs/Mozilla/Command_Line_Options Launch Thunderbird through the command line] with the '''--allow-downgrade''' parameter to override downgrade protection.
 
-'''Note:''' Downgrade protection can be overridden by [https://developer.mozilla.org/en-US/docs/Mozilla/Command_Line_Options launching Thunderbird through the command line] with the '''--allow-downgrade''' parameter.
+Downgrade protection started with [[Find what version of Thunderbird you are using|Thunderbird version]] 68, to force each Thunderbird installation to use a separate profile. In this way, any previous [[Profiles - Where Thunderbird stores your messages and other user data|profile data]] is saved and associated with the first Thunderbird installation which opened it. When you run an older Thunderbird with a new profile, a profile previously used in the higher version is still available in the [[profile manager create and remove thunderbird profiles|Profile Manager]] for use by the more recent version of Thunderbird.
 
 =I already use separate profiles for my different Thunderbird installations=
 If you have already manually created separate profiles for different installations, you will not notice the change.

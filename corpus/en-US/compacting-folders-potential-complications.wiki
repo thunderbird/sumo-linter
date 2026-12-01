@@ -1,6 +1,7 @@
 Occasionally, when a folder is [[Compacting folders|compacted]], the mail messages in the folder seem to disappear. In some cases, there is an interruption or failure to display messages or message lists, which is typically recoverable. In some cases, there may be real data loss, which is not recoverable. Some of the observed behaviours are described and explained below. Please review these items, and if you are still having difficulty, please [https://support.mozilla.org/en-US/questions/new/thunderbird/form post your issue in support].
 
 __TOC__
+
 =Selecting a folder while compact is in progress=
 Thunderbird can not read the index for the file while compacting is in progress, so when you select a folder, the mail in the folder will simply not be displayed until compact completes. When it does complete, the mail will reappear.
 
@@ -10,9 +11,9 @@ Sometimes after the compact, no messages display in the folder due to an interru
 * Cloud syncing (which is not recommended)
 * [https://wiki.mozilla.org/Thunderbird:Testing:Antivirus_Related_Performance_Issues Antivirus software scans] (which is not recommended).
 Here's how you can cure the problem of an empty index file:
-* Right click (control click on macOS) on the folder
-* Select {menu Properties} from folder context menu
-* Use the {button Repair Folder} button
+# [[Template:contextmenu]] on the folder.
+# Select {menu Properties} from folder context menu.
+# Use the {button Repair Folder} button.
 This will force a new index to be built and should recover from this situation without data loss.
 
 =Mail file has previously been deleted=

@@ -1,6 +1,8 @@
-Thunderbird can be used as a client for all of Microsoft's email services (Hotmail, Outlook<!-- -->.com, Windows Live Mail, Office 365, Microsoft 365, etc.) henceforth referred to as ''Microsoft email''. Thunderbird will download messages from the Microsoft server and store them on your local system. Similarly, Thunderbird can be used to compose messages which are sent through Microsoft's mail servers. You can still use Microsoft's web-based application (for example outlook.com) - Thunderbird will query the server and synchronize messages.
+Thunderbird can be used as a client for all of Microsoft's email services (Hotmail, Outlook<!-- -->.com, Windows Live Mail, Office 365, Microsoft 365, etc.) henceforth referred to as ''Microsoft email''. Thunderbird will download messages from the Microsoft server and store them on your local system. Similarly, Thunderbird can be used to compose messages which are sent through Microsoft's mail servers. You can still use Microsoft's web-based application (for example outlook<!-- -->.com) - Thunderbird will query the server and synchronize messages.
+
 __TOC__
-==Configuring servers==
+
+=Configuring servers=
 {note}'''Note''': If you receive a password error in Thunderbird when trying to send or receive messages using POP or IMAP, you may need to sign in using webmail first and [https://support.microsoft.com/en-us/outlook/pop-imap-and-smtp-settings-for-outlook-com enable POP and IMAP as appropriate] under the Settings section of your Microsoft email account.{/note}
 Microsoft accounts are configured automatically in Thunderbird using Thunderbird Account Hub.
 
@@ -10,36 +12,41 @@ For more details please refer to [[Account Hub for Thunderbird Desktop]].
 
 If Thunderbird cannot configure the server settings automatically or you wish to override the automatic configuration, you can manually configure or modify the server settings.
 
-* As of late 2026, here is a screenshot of the IMAP server settings in the Account Hub:
+*As of late 2026, here is a screenshot of the IMAP server settings in the Account Hub:
 *;[[Image:tb157-microsoft-email-imap-account-hub]]
-* And here is a screenshot of the POP server settings in the Account Hub:
+*And here is a screenshot of the POP server settings in the Account Hub:
 *;[[Image:tb157-microsoft-email-pop-account-hub]]
 
-===Manually Configuring IMAP and POP accounts===
+==Manually Configuring IMAP and POP accounts==
 To manually configure or modify Microsoft email account settings:
 # Click Thunderbird app menu {menu ☰} > {menu Account Settings}. The Account Settings dialog window will be displayed.
-# Select your Microsoft email account from the list on the left.
-# In the left panel, below your Microsoft email account name, click on {menu Server Settings}. The server settings will be displayed in the right panel.
+# In the left panel select your Microsoft email account.
+# Below your Microsoft email account name, click on {menu Server Settings}. The server settings will be displayed in the right panel.
 {note}'''Note''': For an explanation of IMAP and POP, please refer to [[Glossary of Terms including types of Accounts]].{/note}
-====IMAP mail account settings====
+
+===IMAP mail account settings===
 Configure the  server settings according to the settings provided by your Microsoft account administrators. Here are some typical settings as of this writing.
-*Server Name: <code>outlook.office366.com</code>
+*Server Name: <code>outlook.office365.com</code>
 *Port: '''993'''
-*User Name: your username (for example: ''tbtesttb@hotmail.com'')
+*User Name: your username (for example: ''tbtesttb@hotmail<!-- -->.com'')
 *Connection security: '''SSL/TLS'''
 *Authentication method: '''OAuth2'''
-====POP mail account settings====
+
+===POP mail account settings===
 Configure the  server settings according to the settings provided by your Microsoft account administrators. Here are some typical settings:
-*Server Name:  <code>outlook.office366.com</code>
+*Server Name:  <code>outlook.office365.com</code>
 *Port: '''995'''
-*User Name: your username (for example: ''tbtesttb@hotmail.com'')
+*User Name: your username (for example: ''tbtesttb@hotmail<!-- -->.com'')
 *Connection security: '''SSL/TLS'''
 *Authentication method: '''OAuth2'''
-===Configuring the SMTP outgoing server===
-Configure the  server settings according to the settings provided by your Microsoft account administrators. Here are some typical settings:
-*At the bottom right, click {button Edit outgoing server…}. 
-**Server Name: smtp-mail.outlook<!-- -->.com
-**Port: '''587'''
-**Connection security: '''STARTTLS'''
-**Authentication method:'''OAuth2'''
-**User Name: your username (for example ''tbtesttb@hotmail.com'')
+
+==Configuring the SMTP outgoing server==
+Configure the  server settings according to the settings provided by your Microsoft account administrators.
+# Click Thunderbird app menu {menu ☰} > {menu Account Settings}. The Account Settings dialog window will be displayed.
+# In the left panel select your Microsoft email account.
+# At the bottom right corner, click {button Edit outgoing server…}. Here are some typical settings:
+*Server Name: smtp-mail.outlook<!-- -->.com
+*Port: '''587'''
+*Connection security: '''STARTTLS'''
+*Authentication method:'''OAuth2'''
+*User Name: your username (for example ''tbtesttb@hotmail<!-- -->.com'')

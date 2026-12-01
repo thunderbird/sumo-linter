@@ -6,8 +6,9 @@ test corpus for `sumo-linter` and as a backup.
 - **Source:** https://support.mozilla.org (production)
 - **Products:** `thunderbird`, `thunderbird-android`
 - **Locale:** en-US
-- **Snapshot taken:** 2026-10-31 (earlier snapshots: 2026-08-04, 2026-09-09)
-- **Articles:** 196 public (the signed-in listing has 202)
+- **Snapshot taken:** 2026-12-01 (earlier snapshots: 2026-08-04, 2026-09-09, 2026-10-31)
+- **Articles:** 195 public (the signed-in listing has 201)
+- **Templates:** last refreshed 2026-10-31
 
 ## Provenance and licensing
 
@@ -22,16 +23,17 @@ there, never here.
 
 ## What is deliberately excluded
 
-7 of the 203 fetched articles are **not committed**. Each is invisible to anonymous
-requests — they are unpublished drafts. Committing them to a public repository would
+The 6 articles that are only in the signed-in listing are **not committed**. Each is
+invisible to anonymous requests, because they are unpublished drafts. The 2026-12-01 refresh
+did not fetch them at all: it ran with `--only` and the anonymous listing. Committing them to a public repository would
 publish content SUMO has not published. They are listed explicitly in the repository
 `.gitignore`, so a stray `git add -A` cannot include them.
 
 **How "public" is decided:** the test is *is this content published*, not *is this page
 anonymously reachable*. For articles the two coincide, and the API has no "public" field, so
-it is decided by asking what an anonymous visitor sees: signed in the listing returns 202
-articles, anonymously 196, and the difference is the drafts (2026-10-31; it was 203 and 196
-on 2026-09-09).
+it is decided by asking what an anonymous visitor sees: signed in the listing returns 201
+articles, anonymously 195, and the difference is the drafts (2026-12-01; it was 202 and 196
+on 2026-10-31, and 203 and 196 on 2026-09-09).
 `tools/scrape/public-index.mjs` does that subtraction and writes `index.public.json`. It
 takes an anonymous listing as an explicit argument rather than fetching one itself, because
 running the listing with the saved session by mistake would silently mark every draft
@@ -53,6 +55,11 @@ page and `/api/1/kb/fix-missing-reply-all-button-152` still answer anonymously, 
 `thunderbird`. It is probably marked obsolete, but that is not verified. Its file was
 removed from `en-US/`, because the corpus follows the listing.
 
+`automatic-account-configuration` was in the 2026-10-31 snapshot and is not in the
+2026-12-01 one, because the Thunderbird listing no longer includes it. It is obsolete,
+verified: its API `html` starts with the warning "This article is obsolete". Its file was
+removed from `en-US/`.
+
 `index.json` and `report.md` are also excluded, because both name those non-public articles.
 `index.public.json` is the committed, public-only equivalent.
 
@@ -61,7 +68,7 @@ The excluded files still exist locally after a scrape, under `corpus/en-US/`, fo
 ## Templates
 
 `templates/en-US/` holds the templates the public articles include — the `[[Template:X]]`
-and `[[T:X]]` constructs, 66 references across 44 of the 196 articles. They are here
+and `[[T:X]]` constructs, 68 references across 45 of the 195 articles (2026-12-01). They are here
 because Thunderbird's *rendered* articles depend on them: a reader sees the template's text,
 not the reference.
 
@@ -99,12 +106,14 @@ lookalike.
 cd tools/scrape
 npm install && npx playwright install chromium
 npm run login -- --base https://support.mozilla.org   # sign in yourself, once
-node scrape.mjs --base https://support.mozilla.org --force   # re-fetch everything
-
 # Decide what is public, from a throwaway profile so the saved admin session
-# cannot make drafts look published, then write the committed index.
+# cannot make drafts look published.
 node scrape.mjs --base https://support.mozilla.org --list-only \
   --profile /tmp/anon-profile > /tmp/anon.txt
+
+# Re-fetch only the public articles, so no draft lands on disk, then write the
+# committed index.
+node scrape.mjs --base https://support.mozilla.org --force --only /tmp/anon.txt
 node public-index.mjs /tmp/anon.txt
 
 npm run report                                        # writes report.md (gitignored)

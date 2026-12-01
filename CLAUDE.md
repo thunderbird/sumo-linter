@@ -15,8 +15,8 @@ their own conventions. This is why the style layer must be a configurable preset
 
 Scope: products `thunderbird` + `thunderbird-android` on **production**
 (`support.mozilla.org`). Locale-aware architecture from day one, but **only en-US is
-implemented**. The signed-in listing has 202 articles. The 196 public ones are committed under `corpus/`,
-refreshed 2026-10-31 (#17). `corpus/README.md` records how the public/non-public split is decided
+implemented**. The signed-in listing has 201 articles. The 195 public ones are committed under `corpus/`,
+refreshed 2026-12-01 (#65). `corpus/README.md` records how the public/non-public split is decided
 and why it cannot be inferred from the API.
 
 ## Current state
@@ -30,22 +30,24 @@ documents of en-US source in total, all round-tripped in CI. It exists for lexer
 *and* for the markup-aware search in issue #6. Thunderbird **style** still applies only to
 `corpus/`.
 
-Linting the committed corpus also reports 17 warnings. All are SW013 (#49), a redundant
-`[[UI:details_end]]` `[[UI:details_start]]` pair. Eight are in `new-thunderbird-android`,
-and revision 367098 removed them on SUMO after the scrape. After the next rescrape, the
-count drops to 9, and you must update the table in `redundant_details_pairs_in_the_corpus`.
+Linting the committed corpus also reports 6 warnings. All are SW013 (#49), a redundant
+`[[UI:details_end]]` `[[UI:details_start]]` pair. The count was 17 before the 2026-12-01
+refresh: revision 367098 removed the 8 in `new-thunderbird-android`, and the 3 in
+`new-thunderbird-desktop` are gone too. After a rescrape, update the table in
+`redundant_details_pairs_in_the_corpus`, because the test fails until you do.
 Until #60 (2026-11-23) the count was 35: SW013 also reported pairs where the next block
 starts with an h1. Removing those on production hid each `=Thunderbird N=` h1 of
 `new-thunderbird-desktop` inside the previous version's last collapsed h2, so a pair is
 redundant only if the next block starts with a heading at the collapsing level.
 
-Linting the committed corpus reports **5 errors, all verified by hand** and all filed:
-#223 and #225 (unbalanced `'''`) and #228 (two `{for}` bugs in
+Linting the committed corpus reports **4 errors, all verified by hand** and all filed:
+#223 and #225 (unbalanced `'''`, in `install-thunderbird-pro-add-thunderbird-desktop` and
+`thunderbird-daily`) and #228 (two `{for}` bugs in
 `keyboard-shortcuts-thunderbird` that the earlier regex audit could not detect, because the
-file's 294/294 tag totals balance). The fifth is new in the 2026-10-31 refresh and filed as
-#248: SW007 in `filelink-large-attachments` line 26, an image link closed with `]]]]`, which
-SUMO renders as a literal `]]`. It was 5 until the 2026-09-09 refresh as well: the SW004 in
-`thunderbird-desktop-and-thundermail` (#224) has since been fixed upstream — so **re-lint after a
+file's 294/294 tag totals balance). It was 5 from the 2026-10-31 refresh until the
+2026-12-01 one: #248, SW007 in `filelink-large-attachments` (an image link closed with
+`]]]]`), is fixed upstream. Before that, the SW004 in
+`thunderbird-desktop-and-thundermail` (#224) was fixed upstream — so **re-lint after a
 rescrape and treat a change in that count as a real signal**, about either the articles or
 the linter.
 

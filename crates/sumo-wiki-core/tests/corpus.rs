@@ -341,8 +341,6 @@ fn redundant_details_pairs_in_the_corpus() {
     let want: &[(&str, usize)] = &[
         ("custom-oauth-advanced-users", 1),
         ("new-email-notifications-thunderbird", 2),
-        ("new-thunderbird-android", 8),
-        ("new-thunderbird-desktop", 3),
         ("stop-screen-brightness-dimming-thunderbird-android", 2),
         ("tb-oauth", 1),
     ];

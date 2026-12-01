@@ -37,6 +37,3 @@ Click on the '''Server Settings''' option under your new account. Make sure the 
 [[Image:e2f8e3847ad5f809e97807318a81f5b7-1263336519-453-1.jpg]]
 
 After saving these changes you should be able to send and receive emails. Other aspects of account configuration are optional and self-explanatory.
-
-=See Also=
-* [http://write.flossmanuals.net/thunderbird/account-set-up/ Account Setup chapter] in the Thunderbird FLOSS manual.

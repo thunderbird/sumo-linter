@@ -1,7 +1,7 @@
 <!-- Note to localizers: Some of this is a copy and paste from https://support.mozilla.org/en-US/kb/thunderbird-beta/ -->
-'''If you are currently using the ESR (Extended Support Release) version of Thunderbird, you may have recently seen a notice titled "Upgrade to Thunderbird Release." We strongly recommend switching from the ESR channel to the Release channel for the best overall experience. To switch from ESR to Release, follow the instructions below.'''
+'''If you are currently using the ESR (Extended Support Release) version of Thunderbird, you may want to switch from the ESR channel to the Release channel for the best overall experience, using the instructions below.'''
 
-The new Release channel receives new features and improvements more quickly, every four weeks instead of annually, including bug fixes and security patches. It offers a good balance between new functionality and stability, making it the best choice for most users. For more details about all available Thunderbird channels, see [[How to select a Thunderbird release channel]]. <!-- note to localizers, the title of the referenced KB article has changed -->
+The Release channel receives new features and improvements more quickly, every two weeks instead of ESR's annual version of a year's worth of new features. It offers a good balance between new functionality and stability, making it the best choice for most users. For more details about all available Thunderbird channels, see [[How to select a Thunderbird release channel]]. <!-- note to localizers, the title of the referenced KB article has changed -->
 {note}Note: Release channel is not yet available for Microsoft Store (for Windows), Snap and Flatpak (Linux).{/note}
 
 = How do I change from ESR to Release? =

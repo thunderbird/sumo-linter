@@ -1,4 +1,4 @@
-Thunderbird offers different release “channels” (update paths) so you can choose the development stage of the app that best fits your needs, whether you prefer stability, early access to features, or want to help shape development. Below is a quick comparison, followed by details about each channel.
+Thunderbird offers different “channels” (update paths) so you can choose the development stage of the application that best fits your needs, whether you prefer stability, early access to features, or want to help shape development. Below is a quick comparison, followed by details about each channel.
 
 If you are running a current version of Thunderbird ESR, you can “update” to the ''Release'' channel.
 
@@ -24,10 +24,10 @@ Here’s a quick comparison to help you decide:
 = Channel details =
 == Thunderbird Release channel (Default) ==
 '''Best for:''' Users who want a Thunderbird that is stable and regularly updated<br>
-'''Update frequency:''' Every four weeks<br>
+'''Update frequency:''' Every two weeks<br>
 '''Download:''' https://thunderbird.net/download/release
 
-This channel receives updates every four weeks that include new features, improvements, bug fixes and security patches. So moving from one release to the next will be less disruptive than updating between major versions of ESR. This channel represents the best balance between new functionality and stability, so it is the default channel starting in 2025 and what most users should download and use. To change to this channel from ESR, see [[Thunderbird Release]]. <!-- this note is wanted as inline text, not  as a formal KB note -->Note: Release channel is not yet available for Microsoft Store (for Windows), Snap and Flatpak (Linux). 
+This channel receives version updates every two weeks that include new features, improvements, bug fixes and security patches. So updating to the next version is less disruptive than updating between annual major versions of ESR, which has a full year of changes. This channel represents the best balance between new functionality and stability, so it is the default channel starting in 2025 and what most users should download and use. To change to this channel from ESR, see [[Thunderbird Release]]. <!-- this note is wanted as inline text, not  as a formal KB note -->Note: Release channel is not yet available for Microsoft Store (for Windows), Snap and Flatpak (Linux). 
 
 {warning}If you have add-ons installed, listed at {menu ≡} > {menu Add-ons and Themes} > {menu Extensions}, please [[Thunderbird add-ons - frequently asked questions|ensure your Thunderbird add-on is supported]] before downloading.{/warning}
 

@@ -5,14 +5,15 @@ You can help by testing, and reporting bugs before they reach release. Thank you
 __TOC__
 
 =README BEFORE using Daily=
-* Protect your Thunderbird data by doing regular [[Profiles - Where Thunderbird stores your messages and other user data#w_backing-up-a-profile|backups of your Thunderbird profile]].
-* High-impact flaws such as data loss may occur. Protect yourself with backups. 
-* New features require new code, so flaws are possible. Flaws may not be fixed quickly because of competing priorities, but do report them. Do remember that patience is required when using test versions.
-* Subscribe and contribute to the [https://thunderbird.topicbox.com/groups/daily/ Thunderbird Daily topicbox community mailing list] to share your thoughts, learn about new features and user experience.
-* '''Thunderbird Daily''' is updated daily.
+Don't be intimidated by this common sense list - they are presented here for your protection.
+* '''Protect your Thunderbird data by doing regular [[Profiles - Where Thunderbird stores your messages and other user data#w_backing-up-a-profile|backups of your Thunderbird profile]].'''
+** High-impact flaws such as data loss may occur. Protect yourself with backups. 
+** New features require new code, so flaws are possible. Please [https://bugzilla.mozilla.org/enter_bug.cgi?product=Thunderbird report flaws], but please be patient because flaws may not be fixed quickly due to competing development priorities.  
+* Subscribe and contribute to the [https://thunderbird.topicbox.com/groups/daily/ daily community discussion list] to share your thoughts, help other users, and learn about new features and user experience.
+* Expect frequent updates, which we use to quickly provide improvements and fixes.
 * Make sure your installer does not install '''Daily''' in a non-Daily program directory - official Mozilla downloads should do this correctly. See [[#w_how-to-install-and-run-daily|How to install and run Daily]] for more information.
+* Add-ons may not work, because authors are not obligated to make their add-ons work for this channel. See [[#w_add-ons|Add-ons]] for more information.
 * If you use Thunderbird mail filters and you have more than one Thunderbird data profile, decide where you want to run your filters - in your '''Daily''' profile or your other profile. Do not use filters in both. 
-* Add-on authors are not obligated to make their add-ons work in '''Daily''', so many of your add-ons may not work. Please submit your issues to the add-on author, and consult the [[Thunderbird add-ons - frequently asked questions#w_what-if-my-add-on-is-broken|Add-ons FAQ]] if you have difficulties.
 * Are you using POP accounts? Unlike IMAP accounts, your only copy of POP mail is in your local Thunderbird data profile and not on a server (unless you changed the default settings). To use a POP account with '''Daily''' you must choose between these options:
 **'''Don't use a POP account with your Daily install:''' Using POP is not recommended, because you risk losing your email if you do not configure ALL of your email clients correctly with your POP accounts.
 **'''If you have to use POP:'''
@@ -26,16 +27,15 @@ How you can help improve Thunderbird, find help, and give help:
 * Post questions about normal Thunderbird usage in [https://support.mozilla.org/questions/new/thunderbird/form Thunderbird support] aka SUMO.
 * Answer questions about Thunderbird usage in [https://support.mozilla.org/questions/thunderbird?filter=recently-unanswered&show=all SUMO].
 * Ask and help with '''Daily'''-specific questions in the [https://thunderbird.topicbox.com/groups/daily Thunderbird Daily topicbox community mailing list].
-* [https://bugzilla.mozilla.org/enter_bug.cgi?product=Thunderbird Report bugs] that you find. Report performance issues by [[Profiling Thunderbird Performance|creating a performance profile]] and adding it to your bug report or support posting.
+* [https://bugzilla.mozilla.org/enter_bug.cgi?product=Thunderbird Report bugs] that you find, with a [[Profiling Thunderbird Performance|performance profile]] if it is a performance issue.
+* [[Mozilla Crash Reporter TB|Submit every crash report]]. Multiple reoprts of the same crash are helpful, and wanted.
 * '''Daily''' does not have Release Notes. But you can get a sense, after the fact, by looking at  [https://www.thunderbird.net/notes/beta Beta release notes]. You can also follow [https://hg.mozilla.org/comm-central/ comm-central checkings via the web page] or subscribe to the [https://hg.mozilla.org/comm-central/rss-log comm-central RSS feed].
-* [[Mozilla Crash Reporter TB|Please submit '''all''' crash reports]].
 * Backup your profile with {menu ≡} > {menu Tools} > {menu Export}.
-* Review the '''Daily''' Start Page which has handy information, accessed in Thunderbird with {for win, linux} {key Alt} > {/for}{menu Go} > {menu Mail Start Page} ([[Keyboard shortcuts - perform common Thunderbird tasks quickly#w_moving-around-thunderbird|keyboard shortcuts]]), or [https://start.thunderbird.net/en-US/daily/ in your browser].  
 * Join us in [https://www.thunderbird.net/participate/ other ways to contribute to the project.]
 
 = Add-ons =
 <!-- DO NOT REMOVE THIS HEADING ANCHOR, there are links to it from other locations -->
-Add-on authors are not obligated to have their add-ons work in '''Daily'''. Some might not work. Consult the [[Thunderbird add-ons - frequently asked questions#w_what-if-my-add-on-is-broken|add-ons FAQ]] if you have difficulty. 
+Add-on authors are not obligated to have their add-ons work for this channel, so some might not work. Consult the [[Thunderbird add-ons - frequently asked questions#w_what-if-my-add-on-is-broken|add-ons FAQ]] if you have difficulty. 
 
 = How to install and run Daily =
 Install Thunderbird Daily into its own program directory. If you download '''Daily''' from official sources, then installation should happen correctly. Do check that it installs to its own program directory, for example <code>C:\Program Files\Mozilla Thunderbird Daily</code>. If you need more help, please refer to installation instructions for [[Install Thunderbird on Windows|Windows]], [[Install Thunderbird on Mac|macOS]], [[Install Thunderbird on Linux|Linux]], and [[Well known sources for downloading the Thunderbird email software|official sources]] for additional details.

@@ -3,8 +3,8 @@
 Thunderbird's Config Editor may be used to view or edit Thunderbird preference settings, which are not accessible through the normal user interface. Modifications made are unsupported and used are at your own risk.
 
 To access the Config Editor:
-* Click {menu ≡} > {menu Settings} > {button General}
-* Scroll down to the bottom and click {button Config Editor...}
+* Click Thunderbird app menu {menu ≡} > {menu Settings} > {button General}
+* Scroll down to the bottom and click {for not tb159}{button Config Editor…}{/for}{for tb159}{button Advanced settings}{/for}
 
 [[Image:Warning on Config editor window]]
 

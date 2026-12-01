@@ -2,9 +2,39 @@
 This article introduces the most interesting new features, improvements, and changes visible to users which are available in [[Thunderbird Release|Thunderbird Release for Desktop]]. For full details, please refer to [[Thunderbird release notes - What's new and known issues]].
 
 __TOC__
-=Thunderbird 157=
-* If your organization uses Microsoft 365 for email, and you’re currently using EWS to connect to your accounts, please read [[Microsoft EWS to Graph Migration October 2026]]
+=Thunderbird 161=
+* Thundermail built-in add-on updated to v2.0.30.
+* Unread badge counts are available on supported Linux taskbars.
+[[UI:details_start]]
+=Thunderbird 160=
+==Settings and Account Settings string changes complete==
+Thunderbird app menu {menu ☰} > {menu Settings}  and Thunderbird app menu {menu ☰} > {menu Account Settings} string changes are finished for this revamp project.
+* A detailed list of the [https://wiki.mozilla.org/User:Rolandtb/strings-153.6.0-159.0-160.0-settings Settings] and [https://wiki.mozilla.org/User:Rolandtb/strings-153.6.0-159.0-160.0-account-settings Account Settings] string changes are on the Mozilla wiki.
+* [[OAuth2 for Thunderbird|OAuth]] sign-in windows now explain when blocked cookies may prevent sign-in.
+[[UI:details_end]]
+[[UI:details_start]]
+=Thunderbird 159=
+==Settings string changes==
+* More improvements to Thunderbird app menu {menu ☰} > {menu Settings}  and Thunderbird app menu {menu ☰} > {menu Account Settings} strings. Most people will not notice since the changes are subtle and do not affect how you use Thunderbird. More technical and veteran Thunderbird users will notice some changes to strings in frequently used settings. For example, to access the Thunderbird [[Config Editor]] in 159, you click on {button Advanced settings} instead of {button Config Editor…}.
+<!-- detailed list of string changes is on the wiki
+https://wiki.mozilla.org/User:Rolandtb/strings-153.6.0-159.0-160.0-account-settings
+https://wiki.mozilla.org/User:Rolandtb/strings-153.6.0-159.0-160.0-settings
+-->
+* More string changes are coming in 160.
+* Changes to the Settings and Account Settings user interface itself are currently planned for a post 160 release.
+[[UI:details_end]]
+[[UI:details_start]]
+=Thunderbird 158=
+==Settings and Account Settings strings==
+* Initial improvements to Thunderbird app menu {menu ☰} > {menu Settings}  and Thunderbird app menu {menu ☰} > {menu Account Settings} strings.
 * Thundermail add-on improvements.
+[[UI:details_end]]
+[[UI:details_start]]
+=Thunderbird 157=
+==Microsoft migration to Graph and Thundermail improvements==
+* If your organization uses Microsoft 365 for email, and you’re currently using EWS to connect to your accounts, please read [[Microsoft EWS to Graph Migration October 2026]].
+* Thundermail add-on improvements.
+[[UI:details_end]]
 [[UI:details_start]]
 =Thunderbird 156=
 ==Custom OAuth manual configuration for POP3==
@@ -199,16 +229,10 @@ Table view now supports horizontal scrolling. This allows you to view wide messa
 [[UI:details_start]]
 ==Thunderbird 139==
 * You can now manually sort folders by dragging and dropping them in the folder pane.
-[[UI:details_end]]
-[[UI:details_start]]
 ==Thunderbird 138==
 * Dark mode and high contrast mode improvements.
-[[UI:details_end]]
-[[UI:details_start]]
 ==Thunderbird 137==
 * Fixed Two-factor authentication via text or email for Office 365 using OAuth2.
-[[UI:details_end]]
-[[UI:details_start]]
 ==Thunderbird 136==
 * New Appearance panel, Thunderbird app menu {menu ☰} > {button Settings} > {menu Appearance}.
 [[UI:details_end]]

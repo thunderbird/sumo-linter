@@ -1,6 +1,5 @@
 [[Template:TBproEarlyBirdInviteOnly]]
-{note}'''NOTE''':If you have a Thundermail invite, you can use '''Send''' as a Filelink provider by signing into Thundermail (Thunderbird app menu  {menu ≡} > {menu Sign in to Thundermail}). Please refer to the following for more details: [[Getting Started with Thunderbird Pro]] and [https://support.tb.pro/hc/sections/43937747865235 our Thunderbird Send Articles].{/note}
-
+{note}'''NOTE:''' If you have a Thundermail invite, you can use '''Send''' as a Filelink provider by signing into Thundermail (Thunderbird app menu {menu ≡} > {menu Sign in to Thundermail}). Please refer to the following for more details: [[Getting Started with Thunderbird Pro]] and [https://support.tb.pro/hc/sections/43937747865235 our Thunderbird Send articles].{/note}
 With Thunderbird's FileLink feature, you can upload large attachments to the cloud and send a link instead of attaching them directly to your email message. This feature is provided by [https://addons.thunderbird.net/thunderbird/tag/filelink Filelink provider add-ons].
 
 __TOC__
@@ -16,14 +15,15 @@ The Thunderbird community has made available a number of [https://addons.thunder
 
 = Adding Filelink =
 To use this feature, you need to install one of the [https://addons.thunderbird.net/thunderbird/tag/filelink Filelink provider add-ons] first, as described below. For some online storage service providers, you may have to first create a new account or configure an existing account with them.
-* Click Thunderbird app menu  {menu ≡} > {menu Settings} > {menu Composition} > scroll down to the '''Attachments'''  section and then click on '''Find more providers...'''.
+* Click Thunderbird app menu  {menu ≡} > {menu Settings} > {menu Composition} > scroll down to the '''Attachments'''  section and then click '''Find more providers…'''.
 * Choose a Filelink Provider add-on, and click {button ＋ Add to Thunderbird}.
 * Confirm add-on permissions from the popup panel by clicking the {button Add} button.
-* In the '''Attachments''' section of the ''Settings'' (see above), click on the button {button Add [Your Filelink provider]}.
+* In the '''Attachments''' section of the ''Settings'' (see above), click the button {button Add [Your Filelink provider]}.
 * Add information as requested by the addon. For example, {button Add WebDAV} if you added the '''WebDAV''' provider.
 * Thunderbird will suggest using Filelink for attachments larger than 5 MB (you can change the threshold in the same section), or you can right-click on a regular attachment to convert it.
 * 5MB or larger is the default threshold for FileLink to automatically offer to share an attachment with one of its providers. Change the size by clicking the up and down arrows or un-check to turn off the automatic offer
-*;[[Image:tb157-macos-up-down-arrows-filelink]]]]
+*;[[Image:tb157-macos-up-down-arrows-filelink]]
+
 = Using Filelink =
 When you attach a file to a message, and the file size exceeds the size you have specified above, Thunderbird will automatically offer to use Filelink:
 ;[[Image:tb157-macos-filelink-offer]]
@@ -32,8 +32,8 @@ When you attach a file to a message, and the file size exceeds the size you have
 After choosing {button Link}, your file will be uploaded in the background and the displayed message will update to:
 ;[[Image:tb157-macos-filelink-your-file-is-being-linked]]
 {note} Regardless of the file size and the Filelink notification, you can always force a file to be attached using Filelink:
-* Choose the down arrow of the {button Attach | v} button on the composition toolbar to access the {menu Filelink} submenu.
-* Right-click on a regular attachment and from the context menu, choose {menu Convert to...} > {menu [Your FileLink provider]}. You can choose from a list of your enabled providers.{/note}
+* Choose the down arrow of the {button 📎 Attach | v} button on the composition toolbar to access the {menu Filelink} submenu.
+* Right-click on a regular attachment and from the context menu, choose {menu Convert to…} > {menu [Your FileLink provider]}. You can choose from a list of your enabled providers.{/note}
 When the linking is complete – that is, your attachment has been uploaded to the service provider – Thunderbird will automatically add a section in the message with a link to the online copy of your file  as shown below (Filelink provider specific information greyed out in the example below):
 ;[[Image:tb157-try2-filelink-linked-anonymous]]
 {note}'''Note:''' The link section will appear in plain text, if '''Compose messages in HTML format''' is turned off in Account Settings.{/note}

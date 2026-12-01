@@ -31,7 +31,7 @@ In Supernova,  the Tab Bar is only displayed if you have two or more tabs. For e
 The Message List Header is new for 115. It shows the current folder name, number of messages, "Quick Filter", and “Message list display options” icon [[Image:tb115-display-options-icon-offical-from-micah]]. If you do not see the Message List Header, click {menu ≡} > {menu View} > {menu Layout} > {menu Message List Header}.
 
 == 5. Folder Pane ==
-The Folder Pane is where your accounts and folders will appear. It will show the account name(s) specified in the [[Configuration Options for Accounts|account settings window]], with default account first, and any additional accounts listed in the order you added them. If you are not seeing the Message List Header, click {menu ≡} > {menu View} > {menu Layout} > {menu Folder Pane}.
+The Folder Pane is where your accounts and folders will appear. It will show the account name(s) specified in the [[Configuration Options for Accounts|account settings window]], with default account first, and any additional accounts listed in the order you added them. If you are not seeing the Folder Pane, click {menu ≡} > {menu View} > {menu Layout} > {menu Folder Pane}.
 
 Within each account, special folders ({filepath Inbox}, {filepath Sent}, {filepath Trash}) will be listed first with unique icons, while other folders will appear in alphabetical order. 
 

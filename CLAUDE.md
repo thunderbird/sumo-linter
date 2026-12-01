@@ -47,7 +47,7 @@ Linting the committed corpus reports **4 errors, all verified by hand** and all 
 file's 294/294 tag totals balance). It was 5 from the 2026-10-31 refresh until the
 2026-12-01 one: #248, SW007 in `filelink-large-attachments` (an image link closed with
 `]]]]`), is fixed upstream. Before that, the SW004 in
-`thunderbird-desktop-and-thundermail` (#224) was fixed upstream — so **re-lint after a
+`thunderbird-desktop-and-thundermail` (#224, closed) was fixed upstream — so **re-lint after a
 rescrape and treat a change in that count as a real signal**, about either the articles or
 the linter.
 
@@ -89,7 +89,8 @@ Phases 1 and 2 are done, pushed, and CI is green. The web app is live at
 - Post the heading-convention consultation: `docs/heading-convention-discussion.md` plus
   the data gist <https://gist.github.com/rtanglao/2708f762f5a4ec71c699827d8bc4071f>.
   **This blocks nothing** — the per-article default needs no decision.
-- Fix the four filed markup bugs: knowledgebase-issues **#223, #224, #225, #228**.
+- Fix the three filed markup bugs: knowledgebase-issues **#223, #225, #228** (#224 was fixed
+  upstream and closed 2026-12-01).
 - knowledgebase-issues **#263**: explain in `markup-chart` and `markup-cheat-sheet` that one
   `[[UI:details_start]]` pair can hold many sections (the linter side, SW013, shipped in #49).
   Both articles are Mozilla-wide, so ask the SUMO content team first.

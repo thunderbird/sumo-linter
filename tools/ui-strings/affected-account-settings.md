@@ -1,4 +1,4 @@
-Account Settings texts that changed in Thunderbird 159 or 160 and that KB articles quote. Made by `tools/ui-strings/shipped_search.py` (thunderbird/sumo-linter#27) from the strings that ship in ESR 153.6.0, Release 159.0 and Beta 160.0, and the corpus snapshot of 2026-10-31.
+Account Settings texts that changed in Thunderbird 159 or 160 and that KB articles quote. Made by `tools/ui-strings/shipped_search.py` (thunderbird/sumo-linter#27) from the strings that ship in ESR 153.6.0, Release 159.0 and Beta 160.0, and the corpus snapshot of 2026-12-01.
 
 Every hit is a candidate for human review: a match in ordinary prose does not always refer to the setting. Line numbers refer to the corpus file, not to the live article. Use the new text from the table below, or from the wiki copy: https://wiki.mozilla.org/User:Rolandtb/strings-153.6.0-159.0-160.0-account-settings
 
@@ -31,7 +31,7 @@ Low confidence: one word, so the matches are mostly other senses. The number is 
 
 - "Change…" → "—": 83
 - "Selection" → "—": 14
-- "Username:" → "—": 23
+- "Username:" → "—": 22
 
 ## Changed in 160: edit when 160 is released
 
@@ -64,7 +64,7 @@ Low confidence: one word, so the matches are mostly other senses. The number is 
 
 ## Known limits
 
-- The corpus is a snapshot from 2026-10-31, not the live KB.
+- The corpus is a snapshot from 2026-12-01, not the live KB.
 - Only en-US source is searched.
 - A text that an article paraphrases, or splits with markup such as `{menu}` or a link, does not match.
 - A cell with several texts lists all the texts that changed together for one setting, so the new text for one old text is among them, not always beside it.

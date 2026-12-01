@@ -33,6 +33,7 @@
  *   node scrape.mjs --list-only # enumerate slugs; no login needed
  *   node scrape.mjs --products '*' --list-only   # every article in the KB
  *   node scrape.mjs --list-only --profile /tmp/anon  # what anonymous users see
+ *   node scrape.mjs --locale de --list-only  # the de articles (#64)
  *   node scrape.mjs --products firefox --only /tmp/anon.txt --out corpus-other
  *   node scrape.mjs --slugs /tmp/templates.txt --out corpus/templates
  *   node scrape.mjs --probe /tmp/candidates.txt   # which slugs exist; no login
@@ -219,13 +220,13 @@ async function sumoPage(ctx) {
  * GET `url` from inside the browser. Returns the parts of a Playwright
  * response that `fetchPath` and `banWait` read.
  */
-async function browserGet(ctx, url) {
+async function browserGet(ctx, url, headers = {}) {
   const page = await sumoPage(ctx);
-  const r = await page.evaluate(async (u) => {
+  const r = await page.evaluate(async ([u, h]) => {
     const ac = new AbortController();
     const timer = setTimeout(() => ac.abort(), 45_000);
     try {
-      const res = await fetch(u, { signal: ac.signal, credentials: 'include' });
+      const res = await fetch(u, { signal: ac.signal, credentials: 'include', headers: h });
       return {
         status: res.status,
         url: res.url,
@@ -235,7 +236,7 @@ async function browserGet(ctx, url) {
     } finally {
       clearTimeout(timer);
     }
-  }, url);
+  }, [url, headers]);
   return {
     status: () => r.status,
     url: () => r.url,
@@ -250,12 +251,12 @@ async function browserGet(ctx, url) {
  *   - challenge interstitial: re-solves in the page, then retries
  * Returns { status, url, body }. `url` is post-redirect, for auth detection.
  */
-async function fetchPath(ctx, page, path) {
+async function fetchPath(ctx, page, path, headers = {}) {
   const url = path.startsWith('http') ? path : `${CONFIG.base}${path}`;
   for (let attempt = 1; attempt <= 4; attempt++) {
     let res;
     try {
-      res = await browserGet(ctx, url);
+      res = await browserGet(ctx, url, headers);
     } catch (e) {
       if (attempt === 4) throw e;
       await sleep(5000);
@@ -347,19 +348,27 @@ async function login(ctx, page) {
 }
 
 /**
- * Enumerate a product's articles.
+ * Enumerate a product's articles in CONFIG.locale.
  * The param is singular `product=`. `products=` is silently ignored and returns
  * the entire 1493-article KB — an invisible mistake.
+ *
+ * The locale is NOT a query parameter (#64). Measured 2026-12-01: `?locale=de`
+ * and `?locale=zz` both return the same 184 en-US articles. Kitsune's
+ * DocumentList takes the locale from the request through Django's
+ * get_language_from_request, i.e. the `Accept-Language` header. Its `locales=`
+ * parameter exists but, combined with `product=`, reaches an unbound variable
+ * in Kitsune (commit 284f5ce), so this sends the header instead.
  */
 async function listArticles(ctx, page, product) {
   const out = [];
+  const headers = { 'Accept-Language': CONFIG.locale };
   // `*` means the whole KB: omit the param entirely rather than sending an empty
   // one. That is the only way to see articles belonging to no product — Template:
   // pages, which are where `{{{n}}}` lives (sumo-linter #1).
   let path = product === '*' ? '/api/1/kb/' : `/api/1/kb/?product=${encodeURIComponent(product)}`;
   let complete = true;
   while (path) {
-    const r = await fetchPath(ctx, page, path);
+    const r = await fetchPath(ctx, page, path, headers);
     if (r.status !== 200) {
       // Keep what we have and say so. Throwing here discarded 51 pages once;
       // a partial list is still useful for sampling. It is NOT useful for
@@ -374,7 +383,25 @@ async function listArticles(ctx, page, product) {
     path = j.next;
     if (path) await sleep(CONFIG.delayMs);
   }
+  if (out.length > 0) await checkListingLocale(ctx, page, out[0].slug, headers);
   return { items: out, complete };
+}
+
+/**
+ * The list entries carry no locale, and a header the server ignored would give
+ * the en-US list with no error. So ask the detail endpoint, which negotiates the
+ * locale the same way and does report it, about the first entry.
+ */
+async function checkListingLocale(ctx, page, slug, headers) {
+  await sleep(CONFIG.delayMs);
+  const r = await fetchPath(ctx, page, `/api/1/kb/${encodeURIComponent(slug)}`, headers);
+  const got = r.status === 200 ? JSON.parse(r.body).locale : `HTTP ${r.status}`;
+  if (got !== CONFIG.locale) {
+    throw new Error(
+      `Asked for locale ${CONFIG.locale}, but the article ${slug} from the listing is ${got}. ` +
+        'The API no longer takes the locale from Accept-Language (#64).'
+    );
+  }
 }
 
 /** Public API detail: metadata plus Kitsune's own rendered HTML (the free oracle). */

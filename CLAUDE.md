@@ -176,6 +176,15 @@ on prod and staging alike.
 **`?product=` is singular.** `?products=thunderbird` is silently ignored and returns the
 entire 1493-article KB. A silent, easy-to-miss trap.
 
+**The KB API takes the locale from `Accept-Language`, not from a parameter** (#64).
+`/api/1/kb/?product=thunderbird&locale=de` and `&locale=zz` both return the 184 en-US
+articles, silently. Kitsune's `DocumentList` uses Django's `get_language_from_request`, so
+`listArticles` sends `Accept-Language: <--locale>`. The `locales=` parameter exists, but
+with `product=` it reaches an unbound variable in Kitsune. The list entries carry no
+locale, so the scraper asks the detail endpoint about the first entry and stops if the
+locale is wrong. Measured 2026-12-01, anonymous: de has 177 public Thunderbird articles,
+with their own slugs.
+
 **SUMO rate-limits aggressively (429), including top-level navigation.** A 429 on a
 navigation surfaces as `net::ERR_HTTP_RESPONSE_CODE_FAILURE`, not a status code. Backoff is
 required in both the in-page fetches and `page.goto`. Bans persist for minutes; retrying

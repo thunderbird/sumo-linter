@@ -77,7 +77,7 @@ Phases 1 and 2 are done, pushed, and CI is green. The web app is live at
   (`tb_shot.py`, `walk.py`, the tour item lists, their tests, history kept). The 153 ESR tour (#57)
   and the 160.0 tour (#55, #56) are published as releases `screenshots-153.6.0` and
   `screenshots-160.0` *here*, with the wiki index page; `RELEASE_REPO` in `tb_shot.py` still points
-  at this repo. Issues #39, #40 and #55 to #59 are still here. de and ja tours are next, with no
+  at this repo. Issues #39, #40 and #55 to #59 were transferred to sumo-desktop-shots on 2026-12-05 as its #1 to #7 (old links redirect). de and ja tours are next, with no
   date. `walk.py --web` serves this repo's `web/`; the web app's walk mode (`web/walk.js`) stays here.
 - **#48, the staging test of the Thunderbird 159 string edits, was closed 2026-12-05 as not
   needed** (it continued #28). The other knowledgebase-issues #247 articles can still be done with

@@ -1,0 +1,930 @@
+{
+ "version": "160.0",
+ "locale": "en-US",
+ "steps": [
+  {
+   "kind": "settings",
+   "id": "category-general",
+   "page": "paneGeneral",
+   "label": "General",
+   "name": "01-settings-paneGeneral",
+   "file": "01-settings-paneGeneral.png",
+   "next": {
+    "id": "category-appearance",
+    "label": "Appearance",
+    "part": null
+   },
+   "next_file": "01-settings-paneGeneral-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "addSearchEngine"
+     },
+     "group": "open",
+     "name": "addSearchEngine",
+     "label": "Add…",
+     "step": "1a",
+     "file": "01a-settings-paneGeneral-addSearchEngine.png",
+     "next_file": "01a-settings-paneGeneral-addSearchEngine-next.png",
+     "base": "01a-settings-paneGeneral-addSearchEngine",
+     "status": "window"
+    },
+    {
+     "target": {
+      "id": "checkDefaultButton"
+     },
+     "group": "open",
+     "name": "checkDefaultButton",
+     "label": "Edit defaults…",
+     "step": "1b",
+     "file": "01b-settings-paneGeneral-checkDefaultButton.png",
+     "next_file": "01b-settings-paneGeneral-checkDefaultButton-next.png",
+     "base": "01b-settings-paneGeneral-checkDefaultButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "manageMessengerLanguagesButton"
+     },
+     "group": "open",
+     "name": "manageMessengerLanguagesButton",
+     "label": "Manage languages…",
+     "step": "1c",
+     "file": "01c-settings-paneGeneral-manageMessengerLanguagesButton.png",
+     "next_file": "01c-settings-paneGeneral-manageMessengerLanguagesButton-next.png",
+     "base": "01c-settings-paneGeneral-manageMessengerLanguagesButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "advancedFonts"
+     },
+     "group": "open",
+     "name": "advancedFonts",
+     "label": "Customize fonts…",
+     "step": "1d",
+     "file": "01d-settings-paneGeneral-advancedFonts.png",
+     "next_file": "01d-settings-paneGeneral-advancedFonts-next.png",
+     "base": "01d-settings-paneGeneral-advancedFonts",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "dockOptions"
+     },
+     "group": "open",
+     "name": "dockOptions",
+     "label": "App icon options…",
+     "step": "1e",
+     "file": "01e-settings-paneGeneral-dockOptions.png",
+     "next_file": "01e-settings-paneGeneral-dockOptions-next.png",
+     "base": "01e-settings-paneGeneral-dockOptions",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "customizeMailAlert"
+     },
+     "group": "open",
+     "name": "customizeMailAlert",
+     "label": "Customize alerts…",
+     "step": "1f",
+     "file": "01f-settings-paneGeneral-customizeMailAlert.png",
+     "next_file": "01f-settings-paneGeneral-customizeMailAlert-next.png",
+     "base": "01f-settings-paneGeneral-customizeMailAlert",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "browseForSound"
+     },
+     "group": "file",
+     "name": "browseForSound",
+     "label": "Select audio…",
+     "step": "1g",
+     "file": null,
+     "next_file": null,
+     "base": "01g-settings-paneGeneral-browseForSound",
+     "status": "a file dialog: needs --file-dialogs"
+    },
+    {
+     "target": {
+      "id": "chooseFolder"
+     },
+     "group": "file",
+     "name": "chooseFolder",
+     "label": "Choose…",
+     "step": "1h",
+     "file": null,
+     "next_file": null,
+     "base": "01h-settings-paneGeneral-chooseFolder",
+     "status": "disabled"
+    },
+    {
+     "target": {
+      "id": "newTagButton"
+     },
+     "group": "open",
+     "name": "newTagButton",
+     "label": "New…",
+     "step": "1i",
+     "file": "01i-settings-paneGeneral-newTagButton.png",
+     "next_file": "01i-settings-paneGeneral-newTagButton-next.png",
+     "base": "01i-settings-paneGeneral-newTagButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "editTagButton"
+     },
+     "group": "open",
+     "name": "editTagButton",
+     "label": "Edit…",
+     "step": "1j",
+     "file": null,
+     "next_file": null,
+     "base": "01j-settings-paneGeneral-editTagButton",
+     "status": "disabled"
+    },
+    {
+     "target": {
+      "id": "showReturnReceipts"
+     },
+     "group": "open",
+     "name": "showReturnReceipts",
+     "label": "Return Receipts…",
+     "step": "1k",
+     "file": "01k-settings-paneGeneral-showReturnReceipts.png",
+     "next_file": "01k-settings-paneGeneral-showReturnReceipts-next.png",
+     "base": "01k-settings-paneGeneral-showReturnReceipts",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "catProxiesButton"
+     },
+     "group": "open",
+     "name": "catProxiesButton",
+     "label": "Connection options…",
+     "step": "1l",
+     "file": "01l-settings-paneGeneral-catProxiesButton.png",
+     "next_file": "01l-settings-paneGeneral-catProxiesButton-next.png",
+     "base": "01l-settings-paneGeneral-catProxiesButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "offlineSettingsButton"
+     },
+     "group": "open",
+     "name": "offlineSettingsButton",
+     "label": "Offline…",
+     "step": "1m",
+     "file": "01m-settings-paneGeneral-offlineSettingsButton.png",
+     "next_file": "01m-settings-paneGeneral-offlineSettingsButton-next.png",
+     "base": "01m-settings-paneGeneral-offlineSettingsButton",
+     "status": "tab dialog"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "settings",
+   "id": "category-appearance",
+   "page": "paneAppearance",
+   "label": "Appearance",
+   "name": "02-settings-paneAppearance",
+   "file": "02-settings-paneAppearance.png",
+   "next": {
+    "id": "category-compose",
+    "label": "Composition",
+    "part": null
+   },
+   "next_file": "02-settings-paneAppearance-next.png",
+   "items": [],
+   "unlisted": []
+  },
+  {
+   "kind": "settings",
+   "id": "category-compose",
+   "page": "paneCompose",
+   "label": "Composition",
+   "name": "03-settings-paneCompose",
+   "file": "03-settings-paneCompose.png",
+   "next": {
+    "id": "category-privacy",
+    "label": "Privacy & Security",
+    "part": null
+   },
+   "next_file": "03-settings-paneCompose-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "editButton"
+     },
+     "group": "open",
+     "name": "editButton",
+     "label": "Manage directories…",
+     "step": "3a",
+     "file": null,
+     "next_file": null,
+     "base": "03a-settings-paneCompose-editButton",
+     "status": "disabled"
+    },
+    {
+     "target": {
+      "id": "attachment_reminder_button"
+     },
+     "group": "open",
+     "name": "attachment_reminder_button",
+     "label": "Edit keywords…",
+     "step": "3b",
+     "file": "03b-settings-paneCompose-attachment_reminder_button.png",
+     "next_file": "03b-settings-paneCompose-attachment_reminder_button-next.png",
+     "base": "03b-settings-paneCompose-attachment_reminder_button",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "addCloudFileAccount"
+     },
+     "group": "menu",
+     "name": "addCloudFileAccount",
+     "label": "Add…",
+     "step": "3c",
+     "file": null,
+     "next_file": null,
+     "base": "03c-settings-paneCompose-addCloudFileAccount",
+     "status": "hidden"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "settings",
+   "id": "category-privacy",
+   "page": "panePrivacy",
+   "label": "Privacy & Security",
+   "name": "04-settings-panePrivacy",
+   "file": "04-settings-panePrivacy.png",
+   "next": {
+    "id": "category-chat",
+    "label": "Chat",
+    "part": null
+   },
+   "next_file": "04-settings-panePrivacy-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "remoteContentExceptions"
+     },
+     "group": "open",
+     "name": "remoteContentExceptions",
+     "label": "Exceptions…",
+     "step": "4a",
+     "file": "04a-settings-panePrivacy-remoteContentExceptions.png",
+     "next_file": "04a-settings-panePrivacy-remoteContentExceptions-next.png",
+     "base": "04a-settings-panePrivacy-remoteContentExceptions",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "cookieExceptions"
+     },
+     "group": "open",
+     "name": "cookieExceptions",
+     "label": "Exceptions…",
+     "step": "4b",
+     "file": "04b-settings-panePrivacy-cookieExceptions.png",
+     "next_file": "04b-settings-panePrivacy-cookieExceptions-next.png",
+     "base": "04b-settings-panePrivacy-cookieExceptions",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "showCookiesButton"
+     },
+     "group": "open",
+     "name": "showCookiesButton",
+     "label": "Show Cookies…",
+     "step": "4c",
+     "file": "04c-settings-panePrivacy-showCookiesButton.png",
+     "next_file": "04c-settings-panePrivacy-showCookiesButton-next.png",
+     "base": "04c-settings-panePrivacy-showCookiesButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "showPasswords"
+     },
+     "group": "open",
+     "name": "showPasswords",
+     "label": "View Saved Passwords…",
+     "step": "4d",
+     "file": "04d-settings-panePrivacy-showPasswords.png",
+     "next_file": "04d-settings-panePrivacy-showPasswords-next.png",
+     "base": "04d-settings-panePrivacy-showPasswords",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "changeMasterPassword"
+     },
+     "group": "open",
+     "name": "changeMasterPassword",
+     "label": "Change Primary Password…",
+     "step": "4e",
+     "file": null,
+     "next_file": null,
+     "base": "04e-settings-panePrivacy-changeMasterPassword",
+     "status": "disabled"
+    },
+    {
+     "target": {
+      "id": "manageCertificatesButton"
+     },
+     "group": "open",
+     "name": "manageCertificatesButton",
+     "label": "Manage Certificates…",
+     "step": "4f",
+     "file": "04f-settings-panePrivacy-manageCertificatesButton.png",
+     "next_file": "04f-settings-panePrivacy-manageCertificatesButton-next.png",
+     "base": "04f-settings-panePrivacy-manageCertificatesButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "viewSecurityDevicesButton"
+     },
+     "group": "open",
+     "name": "viewSecurityDevicesButton",
+     "label": "Security Devices…",
+     "step": "4g",
+     "file": "04g-settings-panePrivacy-viewSecurityDevicesButton.png",
+     "next_file": "04g-settings-panePrivacy-viewSecurityDevicesButton-next.png",
+     "base": "04g-settings-panePrivacy-viewSecurityDevicesButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "keyServerAdd"
+     },
+     "group": "open",
+     "name": "keyServerAdd",
+     "label": "Add…",
+     "step": "4h",
+     "file": "04h-settings-panePrivacy-keyServerAdd.png",
+     "next_file": "04h-settings-panePrivacy-keyServerAdd-next.png",
+     "base": "04h-settings-panePrivacy-keyServerAdd",
+     "status": "window"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "settings",
+   "id": "category-chat",
+   "page": "paneChat",
+   "label": "Chat",
+   "name": "05-settings-paneChat",
+   "file": "05-settings-paneChat.png",
+   "next": {
+    "id": "category-qrexport",
+    "label": "Export for Mobile",
+    "part": null
+   },
+   "next_file": "05-settings-paneChat-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "browseForChatSound"
+     },
+     "group": "file",
+     "name": "browseForChatSound",
+     "label": "Browse…",
+     "step": "5a",
+     "file": null,
+     "next_file": null,
+     "base": "05a-settings-paneChat-browseForChatSound",
+     "status": "disabled"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "settings",
+   "id": "category-qrexport",
+   "page": "paneQrExport",
+   "label": "Export for Mobile",
+   "name": "06-settings-paneQrExport",
+   "file": "06-settings-paneQrExport.png",
+   "next": {
+    "id": "accountButton",
+    "label": "Account Settings",
+    "part": null
+   },
+   "next_file": "06-settings-paneQrExport-next.png",
+   "items": [],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1",
+   "page": "am-main.xhtml",
+   "label": "Mail for dummy@example.invalid",
+   "name": "07-account-account1",
+   "file": "07-account-account1.png",
+   "next": {
+    "id": "account1/am-server.xhtml",
+    "label": "Server Settings",
+    "part": ".container"
+   },
+   "next_file": "07-account-account1-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "identity.sigbrowsebutton",
+      "frame": true
+     },
+     "group": "file",
+     "name": "sigbrowsebutton",
+     "label": "Choose…",
+     "step": "7a",
+     "file": null,
+     "next_file": null,
+     "base": "07a-account-account1-sigbrowsebutton",
+     "status": "disabled"
+    },
+    {
+     "target": {
+      "css": "button[oncommand=\"editVCard()\"]",
+      "frame": true
+     },
+     "group": "open",
+     "name": "editVCard",
+     "label": "Edit Card…",
+     "step": "7b",
+     "file": "07b-account-account1-editVCard.png",
+     "next_file": "07b-account-account1-editVCard-next.png",
+     "base": "07b-account-account1-editVCard",
+     "status": "html dialog"
+    },
+    {
+     "target": {
+      "id": "editSmtp",
+      "frame": true
+     },
+     "group": "open",
+     "name": "editSmtp",
+     "label": "Edit outgoing server…",
+     "step": "7c",
+     "file": "07c-account-account1-editSmtp.png",
+     "next_file": "07c-account-account1-editSmtp-next.png",
+     "base": "07c-account-account1-editSmtp",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "identity.manageIdentitiesbutton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "manageIdentitiesbutton",
+     "label": "Manage Identities…",
+     "step": "7d",
+     "file": "07d-account-account1-manageIdentitiesbutton.png",
+     "next_file": "07d-account-account1-manageIdentitiesbutton-next.png",
+     "base": "07d-account-account1-manageIdentitiesbutton",
+     "status": "tab dialog"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1/am-server.xhtml",
+   "page": "am-server.xhtml",
+   "label": "Server Settings",
+   "name": "08-account-account1-am-server",
+   "file": "08-account-account1-am-server.png",
+   "next": {
+    "id": "account1/am-copies.xhtml",
+    "label": "Copies & Folders",
+    "part": ".container"
+   },
+   "next_file": "08-account-account1-am-server-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "msgTrashFolderPicker",
+      "frame": true
+     },
+     "group": "menu",
+     "name": "msgTrashFolderPicker",
+     "label": "Choose Folder…",
+     "step": "8a",
+     "file": null,
+     "next_file": null,
+     "base": "08a-account-account1-am-server-msgTrashFolderPicker",
+     "status": "a drop-down menu: not clicked"
+    },
+    {
+     "target": {
+      "id": "server.imapAdvancedButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "imapAdvancedButton",
+     "label": "Advanced…",
+     "step": "8b",
+     "file": "08b-account-account1-am-server-imapAdvancedButton.png",
+     "next_file": "08b-account-account1-am-server-imapAdvancedButton-next.png",
+     "base": "08b-account-account1-am-server-imapAdvancedButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "server.ewsAdvancedButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "ewsAdvancedButton",
+     "label": "Advanced…",
+     "step": "8c",
+     "file": null,
+     "next_file": null,
+     "base": "08c-account-account1-am-server-ewsAdvancedButton",
+     "status": "hidden"
+    },
+    {
+     "target": {
+      "id": "server.popAdvancedButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "popAdvancedButton",
+     "label": "Advanced…",
+     "step": "8d",
+     "file": null,
+     "next_file": null,
+     "base": "08d-account-account1-am-server-popAdvancedButton",
+     "status": "hidden"
+    },
+    {
+     "target": {
+      "id": "browseForNewsrc",
+      "frame": true
+     },
+     "group": "file",
+     "name": "browseForNewsrc",
+     "label": "Browse…",
+     "step": "8e",
+     "file": null,
+     "next_file": null,
+     "base": "08e-account-account1-am-server-browseForNewsrc",
+     "status": "hidden"
+    },
+    {
+     "target": {
+      "id": "browseForLocalFolder",
+      "frame": true
+     },
+     "group": "file",
+     "name": "browseForLocalFolder",
+     "label": "Browse…",
+     "step": "8f",
+     "file": null,
+     "next_file": null,
+     "base": "08f-account-account1-am-server-browseForLocalFolder",
+     "status": "a file dialog: needs --file-dialogs"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1/am-copies.xhtml",
+   "page": "am-copies.xhtml",
+   "label": "Copies & Folders",
+   "name": "09-account-account1-am-copies",
+   "file": "09-account-account1-am-copies.png",
+   "next": {
+    "id": "account1/am-addressing.xhtml",
+    "label": "Composition & Addressing",
+    "part": ".container"
+   },
+   "next_file": "09-account-account1-am-copies-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "archiveHierarchyButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "archiveHierarchyButton",
+     "label": "Archive options…",
+     "step": "9a",
+     "file": "09a-account-account1-am-copies-archiveHierarchyButton.png",
+     "next_file": "09a-account-account1-am-copies-archiveHierarchyButton-next.png",
+     "base": "09a-account-account1-am-copies-archiveHierarchyButton",
+     "status": "tab dialog"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1/am-addressing.xhtml",
+   "page": "am-addressing.xhtml",
+   "label": "Composition & Addressing",
+   "name": "10-account-account1-am-addressing",
+   "file": "10-account-account1-am-addressing.png",
+   "next": {
+    "id": "account1/am-junk.xhtml",
+    "label": "Manage spam",
+    "part": ".container"
+   },
+   "next_file": "10-account-account1-am-addressing-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "globalComposingPrefsLink",
+      "frame": true
+     },
+     "group": "goto",
+     "name": "globalComposingPrefsLink",
+     "label": "Global Composing Preferences…",
+     "step": "10a",
+     "file": null,
+     "next_file": null,
+     "base": "10a-account-account1-am-addressing-globalComposingPrefsLink",
+     "status": "goes to a Settings pane: not clicked"
+    },
+    {
+     "target": {
+      "id": "editButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "editButton",
+     "label": "Edit Directories…",
+     "step": "10b",
+     "file": null,
+     "next_file": null,
+     "base": "10b-account-account1-am-addressing-editButton",
+     "status": "disabled"
+    },
+    {
+     "target": {
+      "id": "globalAddressingPrefsLink",
+      "frame": true
+     },
+     "group": "goto",
+     "name": "globalAddressingPrefsLink",
+     "label": "Global Addressing Preferences…",
+     "step": "10c",
+     "file": null,
+     "next_file": null,
+     "base": "10c-account-account1-am-addressing-globalAddressingPrefsLink",
+     "status": "goes to a Settings pane: not clicked"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1/am-junk.xhtml",
+   "page": "am-junk.xhtml",
+   "label": "Manage spam",
+   "name": "11-account-account1-am-junk",
+   "file": "11-account-account1-am-junk.png",
+   "next": {
+    "id": "account1/am-offline.xhtml",
+    "label": "Synchronization & Storage",
+    "part": ".container"
+   },
+   "next_file": "11-account-account1-am-junk-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "actionTargetFolder",
+      "frame": true
+     },
+     "group": "menu",
+     "name": "actionTargetFolder",
+     "label": "Choose Folder…",
+     "step": "11a",
+     "file": null,
+     "next_file": null,
+     "base": "11a-account-account1-am-junk-actionTargetFolder",
+     "status": "a drop-down menu: not clicked"
+    },
+    {
+     "target": {
+      "id": "globalJunkPrefsLink",
+      "frame": true
+     },
+     "group": "goto",
+     "name": "globalJunkPrefsLink",
+     "label": "Global spam settings…",
+     "step": "11b",
+     "file": null,
+     "next_file": null,
+     "base": "11b-account-account1-am-junk-globalJunkPrefsLink",
+     "status": "goes to a Settings pane: not clicked"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1/am-offline.xhtml",
+   "page": "am-offline.xhtml",
+   "label": "Synchronization & Storage",
+   "name": "12-account-account1-am-offline",
+   "file": "12-account-account1-am-offline.png",
+   "next": {
+    "id": "account1/am-e2e.xhtml",
+    "label": "End-To-End Encryption",
+    "part": ".container"
+   },
+   "next_file": "12-account-account1-am-offline-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "selectImapFoldersButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "selectImapFoldersButton",
+     "label": "Offline folder settings…",
+     "step": "12a",
+     "file": "12a-account-account1-am-offline-selectImapFoldersButton.png",
+     "next_file": "12a-account-account1-am-offline-selectImapFoldersButton-next.png",
+     "base": "12a-account-account1-am-offline-selectImapFoldersButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "selectNewsgroupsButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "selectNewsgroupsButton",
+     "label": "Select newsgroups for offline use…",
+     "step": "12b",
+     "file": null,
+     "next_file": null,
+     "base": "12b-account-account1-am-offline-selectNewsgroupsButton",
+     "status": "hidden"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1/am-e2e.xhtml",
+   "page": "am-e2e.xhtml",
+   "label": "End-To-End Encryption",
+   "name": "13-account-account1-am-e2e",
+   "file": "13-account-account1-am-e2e.png",
+   "next": {
+    "id": "account1/am-mdn.xhtml",
+    "label": "Return Receipts",
+    "part": ".container"
+   },
+   "next_file": "13-account-account1-am-e2e-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "addOpenPgpButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "addOpenPgpButton",
+     "label": "Add Key…",
+     "step": "13a",
+     "file": "13a-account-account1-am-e2e-addOpenPgpButton.png",
+     "next_file": "13a-account-account1-am-e2e-addOpenPgpButton-next.png",
+     "base": "13a-account-account1-am-e2e-addOpenPgpButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "signingCertSelectButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "signingCertSelectButton",
+     "label": "Select…",
+     "step": "13b",
+     "file": "13b-account-account1-am-e2e-signingCertSelectButton.png",
+     "next_file": "13b-account-account1-am-e2e-signingCertSelectButton-next.png",
+     "base": "13b-account-account1-am-e2e-signingCertSelectButton",
+     "status": "window"
+    },
+    {
+     "target": {
+      "id": "encryptionCertSelectButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "encryptionCertSelectButton",
+     "label": "Select…",
+     "step": "13c",
+     "file": "13c-account-account1-am-e2e-encryptionCertSelectButton.png",
+     "next_file": "13c-account-account1-am-e2e-encryptionCertSelectButton-next.png",
+     "base": "13c-account-account1-am-e2e-encryptionCertSelectButton",
+     "status": "window"
+    },
+    {
+     "target": {
+      "id": "generateCSRButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "generateCSRButton",
+     "label": "Generate and save a CSR file as…",
+     "step": "13d",
+     "file": "13d-account-account1-am-e2e-generateCSRButton.png",
+     "next_file": "13d-account-account1-am-e2e-generateCSRButton-next.png",
+     "base": "13d-account-account1-am-e2e-generateCSRButton",
+     "status": "window"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "account1/am-mdn.xhtml",
+   "page": "am-mdn.xhtml",
+   "label": "Return Receipts",
+   "name": "14-account-account1-am-mdn",
+   "file": "14-account-account1-am-mdn.png",
+   "next": {
+    "id": "smtp",
+    "label": "Outgoing Server",
+    "part": ".container"
+   },
+   "next_file": "14-account-account1-am-mdn-next.png",
+   "items": [
+    {
+     "target": {
+      "id": "globalReceiptsLink",
+      "frame": true
+     },
+     "group": "goto",
+     "name": "globalReceiptsLink",
+     "label": "Global Preferences…",
+     "step": "14a",
+     "file": null,
+     "next_file": null,
+     "base": "14a-account-account1-am-mdn-globalReceiptsLink",
+     "status": "goes to a Settings pane: not clicked"
+    }
+   ],
+   "unlisted": []
+  },
+  {
+   "kind": "account",
+   "id": "smtp",
+   "page": "am-smtp.xhtml",
+   "label": "Outgoing Server",
+   "name": "15-account-smtp",
+   "file": "15-account-smtp.png",
+   "next": null,
+   "next_file": null,
+   "items": [
+    {
+     "target": {
+      "id": "addButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "addButton",
+     "label": "Add…",
+     "step": "15a",
+     "file": "15a-account-smtp-addButton.png",
+     "next_file": "15a-account-smtp-addButton-next.png",
+     "base": "15a-account-smtp-addButton",
+     "status": "tab dialog"
+    },
+    {
+     "target": {
+      "id": "editButton",
+      "frame": true
+     },
+     "group": "open",
+     "name": "editButton",
+     "label": "Edit…",
+     "step": "15b",
+     "file": null,
+     "next_file": null,
+     "base": "15b-account-smtp-editButton",
+     "status": "disabled"
+    }
+   ],
+   "unlisted": []
+  }
+ ]
+}

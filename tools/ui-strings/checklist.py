@@ -7,7 +7,7 @@
     python3 -I tools/ui-strings/checklist.py SLUG... [--carry OLD.md] > checklist.md
 
 It reads proposals/<slug>.md, the reports of propose_edits.py, and writes a
-GitHub checklist in the form of the #28 one, which walk.py walks: per article,
+GitHub checklist in the form of the #28 one, which walk.py (in sumo-desktop-shots) walks: per article,
 the lines to confirm, the lines to write by hand, the headings, the automatic
 replacements, and the steps before saving; then the evaluation.
 
